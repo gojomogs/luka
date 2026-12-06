@@ -439,7 +439,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 8,
+      "progress": 9,
       "id": "e6388ec6-c12c-4c4c-85a6-b4b868c37fc7",
       "player_a": "856783136833667072",
       "player_b": "870354420049776710",
@@ -604,13 +604,30 @@
       "label": "Claim cards from 15 different series together",
       "progress": 0,
       "series_seen": [
-        "Honkai: Star Rail"
+        "Honkai: Star Rail",
+        "The Legend of Zelda: Hryule Warriors"
       ],
       "id": "5b1f04a4-c14f-4eee-a3b3-9c020b769960",
       "player_a": "1328096032260755507",
       "player_b": "1287784193987711000",
       "started_at": 1796561012.908606,
       "channel_id": 1543944315691335701
+    },
+    "b5279783-36ed-4e05-9530-452badd81123": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [
+        "A First of Summers",
+        "Behind the Stage",
+        "A Terrified Teacher in a Ghoul School!"
+      ],
+      "id": "b5279783-36ed-4e05-9530-452badd81123",
+      "player_a": "899114077706657852",
+      "player_b": "834374188042289162",
+      "started_at": 1796562500.9616396,
+      "channel_id": 1573836577384440021
     }
   },
   "weekly": {
@@ -7909,8 +7926,8 @@
       "claim": 0
     },
     "1388187436894523645": {
-      "drop": 31,
-      "claim": 33
+      "drop": 20,
+      "claim": 28
     },
     "748667166605443113": {
       "drop": 0,
@@ -8142,7 +8159,7 @@
     },
     "856783136833667072": {
       "drop": 0,
-      "claim": 23
+      "claim": 22
     },
     "979524252124471337": {
       "drop": 17,
@@ -9201,7 +9218,7 @@
       "claim": 0
     },
     "1028046694992064512": {
-      "drop": 5,
+      "drop": 0,
       "claim": 7
     },
     "1348908710331682816": {
@@ -12221,8 +12238,8 @@
       "claim": 9
     },
     "1310028877485314098": {
-      "drop": 15,
-      "claim": 40
+      "drop": 0,
+      "claim": 39
     },
     "978303489845379133": {
       "drop": 0,
@@ -12853,8 +12870,8 @@
       "claim": 33
     },
     "899114077706657852": {
-      "drop": 5,
-      "claim": 14
+      "drop": 0,
+      "claim": 12
     },
     "1502485077626585229": {
       "drop": 15,
@@ -13065,7 +13082,7 @@
       "claim": 28
     },
     "834374188042289162": {
-      "drop": 3,
+      "drop": 2,
       "claim": 5
     },
     "1151512609409998959": {
