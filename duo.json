@@ -592,12 +592,27 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 22,
+      "progress": 23,
       "id": "6a0676fe-8a77-4666-b47b-b583eec657ee",
       "player_a": "1151512609409998959",
       "player_b": "1125010005066784860",
       "started_at": 1796563745.513456,
       "channel_id": 1550606991020400760
+    },
+    "92cf8c53-bfdb-49ea-b11d-42fa26a2b6cc": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [
+        "Neverness to Everness",
+        "Project Sekai: Colorful Stage!"
+      ],
+      "id": "92cf8c53-bfdb-49ea-b11d-42fa26a2b6cc",
+      "player_a": "821931283164823572",
+      "player_b": "886247125292306432",
+      "started_at": 1796577234.4374824,
+      "channel_id": 1569069406615638196
     }
   },
   "weekly": {
@@ -8296,8 +8311,8 @@
       "claim": 22
     },
     "775822038601564201": {
-      "drop": 5,
-      "claim": 6
+      "drop": 0,
+      "claim": 1
     },
     "1121384152260939786": {
       "drop": 0,
@@ -10236,8 +10251,8 @@
       "claim": 0
     },
     "823151930414333963": {
-      "drop": 5,
-      "claim": 14
+      "drop": 0,
+      "claim": 13
     },
     "1306266817291092029": {
       "drop": 0,
