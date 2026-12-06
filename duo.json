@@ -582,7 +582,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 31,
+      "progress": 32,
       "id": "6a0676fe-8a77-4666-b47b-b583eec657ee",
       "player_a": "1151512609409998959",
       "player_b": "1125010005066784860",
@@ -605,7 +605,8 @@
         "Debut or Die",
         "Persona",
         "My Little Pony",
-        "Under The Green Light"
+        "Under The Green Light",
+        "Soul Eater"
       ],
       "id": "92cf8c53-bfdb-49ea-b11d-42fa26a2b6cc",
       "player_a": "821931283164823572",
@@ -634,6 +635,17 @@
       "player_b": "659551200366034953",
       "started_at": 1796580236.6439974,
       "channel_id": 1543386056240406528
+    },
+    "0f92323d-dac5-47ca-8954-3415ecb2ce5d": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "0f92323d-dac5-47ca-8954-3415ecb2ce5d",
+      "player_a": "1058900013201231992",
+      "player_b": "1473475651725164714",
+      "started_at": 1796584295.199224,
+      "channel_id": 1569069406615638196
     }
   },
   "weekly": {
@@ -8716,8 +8728,8 @@
       "claim": 0
     },
     "1090876215172284476": {
-      "drop": 5,
-      "claim": 33
+      "drop": 1,
+      "claim": 32
     },
     "1224483086385807450": {
       "drop": 0,
