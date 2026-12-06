@@ -22764,10 +22764,10 @@
     "name": "Ryomen Sukuna",
     "series": "Jujutsu Kaisen",
     "stars": 1,
-    "weight": 5,
+    "weight": 10,
     "image": "card_art/ryomen_rare_2.png",
     "frame": "common",
-    "version": "rare"
+    "version": "V2"
   },
   {
     "id": "esu_rare",
@@ -23168,5 +23168,15 @@
     "image": "card_art/midori_rare.png",
     "frame": "green",
     "version": "rare"
+  },
+  {
+    "id": "shawn_common_2",
+    "name": "Shawn",
+    "series": "Life Makeover",
+    "stars": 1,
+    "weight": 10,
+    "image": "card_art/shawn_common_2.png",
+    "frame": "common",
+    "version": "common"
   }
 ]
