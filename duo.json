@@ -510,33 +510,6 @@
       "started_at": 1795311885.004321,
       "channel_id": 1555713389500829706
     },
-    "0fca374d-5ab5-4f4a-bbd6-30fb3b2baa12": {
-      "type": "claim_series",
-      "target": 15,
-      "label": "Claim cards from 15 different series together",
-      "progress": 0,
-      "series_seen": [
-        "Tokyo Debunker",
-        "Dandadan",
-        "Wuthering Waves",
-        "Nijisanji",
-        "Alien Stage",
-        "Fake Fact Lips",
-        "Secrets of the Silent Witch",
-        "Genshin Impact",
-        "Punishing: Gray Raven",
-        "Splatoon",
-        "ZENO",
-        "My Hero Academia",
-        "Jojo\u2019s Bizarre Adventure",
-        "I Love Amy"
-      ],
-      "id": "0fca374d-5ab5-4f4a-bbd6-30fb3b2baa12",
-      "player_a": "779218661096292352",
-      "player_b": "1529097630552948908",
-      "started_at": 1795349707.5594985,
-      "channel_id": 1554750617086590996
-    },
     "ae6c20ba-0ab1-493d-a3ae-bd2decb77993": {
       "type": "claim_series",
       "target": 15,
@@ -553,7 +526,8 @@
         "Doki Doki Literature Club!",
         "Witch Hat Atelier",
         "Fragaria Memories",
-        "DC"
+        "DC",
+        "Honkai: Star Rail"
       ],
       "id": "ae6c20ba-0ab1-493d-a3ae-bd2decb77993",
       "player_a": "989728138219094057",
@@ -5656,6 +5630,10 @@
       {
         "timestamp": 1794267433.8432133,
         "partner_id": "920855275588681759"
+      },
+      {
+        "timestamp": 1796637785.0474188,
+        "partner_id": "779218661096292352"
       }
     ],
     "779218661096292352": [
@@ -5670,6 +5648,10 @@
       {
         "timestamp": 1794392133.438758,
         "partner_id": "799173789404626964"
+      },
+      {
+        "timestamp": 1796637785.0474188,
+        "partner_id": "1529097630552948908"
       }
     ],
     "479372052638203905": [
@@ -6659,8 +6641,8 @@
     "1146772200016326676": 1793694766.6771822,
     "727441845789130804": 1791013655.1875215,
     "823151930414333963": 1794293738.0907323,
-    "1529097630552948908": 1794267433.8432133,
-    "779218661096292352": 1794392133.438758,
+    "1529097630552948908": 1796637785.0474188,
+    "779218661096292352": 1796637785.0474188,
     "479372052638203905": 1793208621.801663,
     "1070842549318721567": 1794230562.7363865,
     "888797740392407040": 1793209643.8197565,
@@ -13349,7 +13331,7 @@
       "claim": 32
     },
     "1529097630552948908": {
-      "drop": 0,
+      "drop": 1,
       "claim": 4
     },
     "961900468307623947": {
@@ -13369,7 +13351,7 @@
       "claim": 2
     },
     "779218661096292352": {
-      "drop": 0,
+      "drop": 1,
       "claim": 10
     },
     "799173789404626964": {
