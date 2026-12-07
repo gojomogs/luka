@@ -596,7 +596,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 4,
+      "progress": 5,
       "id": "0f92323d-dac5-47ca-8954-3415ecb2ce5d",
       "player_a": "1058900013201231992",
       "player_b": "1473475651725164714",
@@ -635,6 +635,21 @@
       "player_b": "1157782319483068476",
       "started_at": 1796602673.037796,
       "channel_id": 1540149985650282596
+    },
+    "b6d3080c-70ee-4eeb-96b8-303a03201813": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [
+        "BLUELOCK",
+        "Deltarune"
+      ],
+      "id": "b6d3080c-70ee-4eeb-96b8-303a03201813",
+      "player_a": "749958760532934736",
+      "player_b": "755211531674845235",
+      "started_at": 1796615000.9702384,
+      "channel_id": 1543275611663896706
     }
   },
   "weekly": {
@@ -10666,7 +10681,7 @@
     },
     "1472728974751957095": {
       "drop": 0,
-      "claim": 12
+      "claim": 11
     },
     "598667773622747254": {
       "drop": 0,
@@ -13853,6 +13868,18 @@
       "claim": 5
     },
     "1285323764330004627": {
+      "drop": 0,
+      "claim": 0
+    },
+    "812994042182893629": {
+      "drop": 0,
+      "claim": 0
+    },
+    "793770098548539404": {
+      "drop": 0,
+      "claim": 0
+    },
+    "1469874997840449699": {
       "drop": 0,
       "claim": 0
     }
