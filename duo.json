@@ -546,38 +546,6 @@
       "started_at": 1796750153.2385435,
       "channel_id": 1567894217404194989
     },
-    "ea954427-f8ff-4da3-a054-dbe5021cee99": {
-      "type": "claim_characters",
-      "target": 20,
-      "label": "Obtain 20 unique characters together",
-      "progress": 0,
-      "characters_seen": [
-        "Echidna",
-        "Yoo Joonghyuk",
-        "Jingran",
-        "Chiori",
-        "Rin",
-        "Rem",
-        "Maria De La Rosa",
-        "Elias Pratt",
-        "Talia Al Ghul",
-        "Mephistopheles",
-        "Ellen Joe",
-        "Yuuna",
-        "Rogue",
-        "Hifumi Izanami",
-        "Barbara",
-        "Tetsuya Kuroko",
-        "Shinko Windy",
-        "Giorno Giovanna",
-        "Eren Yeager"
-      ],
-      "id": "ea954427-f8ff-4da3-a054-dbe5021cee99",
-      "player_a": "420699083238539285",
-      "player_b": "1178380074001645660",
-      "started_at": 1796765029.7750118,
-      "channel_id": 1548954162337943572
-    },
     "1d1bdfb8-e7db-49bc-aeef-c7ba9084e851": {
       "type": "claim_count",
       "target": 60,
@@ -601,7 +569,8 @@
         "Toilet-bound Hanako-kun",
         "Neverness to Everness",
         "Honkai: Star Rail",
-        "Zenless Zone Zero"
+        "Zenless Zone Zero",
+        "Ensemble Stars!"
       ],
       "id": "9f8874f6-9c84-48fb-b300-52ae0ee0e71e",
       "player_a": "1122003954436407336",
@@ -4381,6 +4350,10 @@
       {
         "timestamp": 1795275687.5923007,
         "partner_id": "1178380074001645660"
+      },
+      {
+        "timestamp": 1796818402.1115053,
+        "partner_id": "1178380074001645660"
       }
     ],
     "1178380074001645660": [
@@ -4398,6 +4371,10 @@
       },
       {
         "timestamp": 1795275687.5923007,
+        "partner_id": "420699083238539285"
+      },
+      {
+        "timestamp": 1796818402.1115053,
         "partner_id": "420699083238539285"
       }
     ],
@@ -6697,8 +6674,8 @@
     "1382686382690013196": 1793678270.854356,
     "1273199528614563961": 1790512998.1729646,
     "1295041201095053515": 1794658733.4689765,
-    "420699083238539285": 1795275687.5923007,
-    "1178380074001645660": 1795275687.5923007,
+    "420699083238539285": 1796818402.1115053,
+    "1178380074001645660": 1796818402.1115053,
     "1321274187045666918": 1789508021.142022,
     "551877849192202255": 1796699575.4368763,
     "1058900013201231992": 1796671273.0858684,
@@ -7201,16 +7178,16 @@
       "claim": 0
     },
     "420699083238539285": {
-      "drop": 16,
-      "claim": 16
+      "drop": 17,
+      "claim": 17
     },
     "1015773671081656331": {
       "drop": 0,
       "claim": 28
     },
     "1178380074001645660": {
-      "drop": 24,
-      "claim": 25
+      "drop": 25,
+      "claim": 26
     },
     "936932775393632266": {
       "drop": 32,
