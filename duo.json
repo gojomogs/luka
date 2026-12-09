@@ -562,7 +562,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 53,
+      "progress": 54,
       "id": "05469321-1336-4fdd-b835-418bce102147",
       "player_a": "982952116039598161",
       "player_b": "1320791571175575664",
@@ -623,6 +623,18 @@
       "player_b": "960884355805351977",
       "started_at": 1796785316.3678603,
       "channel_id": 1543500231692263485
+    },
+    "9f8874f6-9c84-48fb-b300-52ae0ee0e71e": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [],
+      "id": "9f8874f6-9c84-48fb-b300-52ae0ee0e71e",
+      "player_a": "1122003954436407336",
+      "player_b": "417141882611826688",
+      "started_at": 1796813795.1784408,
+      "channel_id": 1543597816419459122
     }
   },
   "weekly": {
@@ -7252,7 +7264,7 @@
     },
     "1271962211606204560": {
       "drop": 0,
-      "claim": 8
+      "claim": 7
     },
     "899806964710801499": {
       "drop": 0,
