@@ -565,7 +565,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 53,
+      "progress": 54,
       "id": "f79d7f3c-2b66-4052-8d51-59a715832451",
       "player_a": "1328096032260755507",
       "player_b": "1125010005066784860",
@@ -654,7 +654,9 @@
       "target": 20,
       "label": "Obtain 20 unique characters together",
       "progress": 0,
-      "characters_seen": [],
+      "characters_seen": [
+        "Azul Ashengrotto"
+      ],
       "id": "cdcd4a8b-338b-4390-8b7b-c224ea6f4025",
       "player_a": "551877849192202255",
       "player_b": "1051844078184173573",
@@ -10715,7 +10717,7 @@
     },
     "1328096032260755507": {
       "drop": 0,
-      "claim": 2
+      "claim": 1
     },
     "882919289399676939": {
       "drop": 0,
