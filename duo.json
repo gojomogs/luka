@@ -542,7 +542,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 41,
+      "progress": 42,
       "id": "1d1bdfb8-e7db-49bc-aeef-c7ba9084e851",
       "player_a": "764446760004354048",
       "player_b": "960884355805351977",
@@ -564,7 +564,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 49,
+      "progress": 50,
       "id": "f79d7f3c-2b66-4052-8d51-59a715832451",
       "player_a": "1328096032260755507",
       "player_b": "1125010005066784860",
@@ -614,6 +614,17 @@
       "player_b": "1415199399469908020",
       "started_at": 1796891159.653125,
       "channel_id": 1550606991020400760
+    },
+    "7c9d01b8-0612-47b8-bcb5-799fb16285e0": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "7c9d01b8-0612-47b8-bcb5-799fb16285e0",
+      "player_a": "834374188042289162",
+      "player_b": "547774305803436032",
+      "started_at": 1796904062.277269,
+      "channel_id": 1550899049077416078
     }
   },
   "weekly": {
