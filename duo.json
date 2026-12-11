@@ -513,7 +513,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 50,
+      "progress": 51,
       "id": "a94a138a-8fa4-409a-812f-f483c6599125",
       "player_a": "1427948992268079157",
       "player_b": "953615292641185804",
@@ -646,11 +646,24 @@
       "target": 15,
       "label": "Claim cards from 15 different series together",
       "progress": 0,
-      "series_seen": [],
+      "series_seen": [
+        "Kimetsu no Yaiba"
+      ],
       "id": "e7739a91-6fd1-4ab7-986f-e7178c576441",
       "player_a": "1382686382690013196",
       "player_b": "1332218021103534121",
       "started_at": 1796972877.353287,
+      "channel_id": 1545569633959018597
+    },
+    "e469d6b2-6a15-4d9c-8f18-af77316dc4d3": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "e469d6b2-6a15-4d9c-8f18-af77316dc4d3",
+      "player_a": "1245310885216522280",
+      "player_b": "1201217719106809888",
+      "started_at": 1796972939.2345092,
       "channel_id": 1545569633959018597
     }
   },
@@ -8155,7 +8168,7 @@
     },
     "960884355805351977": {
       "drop": 0,
-      "claim": 5
+      "claim": 4
     },
     "910310678206746664": {
       "drop": 0,
