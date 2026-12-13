@@ -1,60 +1,76 @@
 {
   "merchants": [
     {
-      "id": "voyager_merchant_1796934850_6282",
+      "id": "voyager_merchant_1797194052_8547",
       "template_id": "voyager_merchant",
       "wants": [
         {
-          "id": "wanderer_common_2",
-          "name": "Wanderer",
+          "id": "varka_common",
+          "name": "Varka",
           "series": "Genshin Impact",
-          "stars": 2,
-          "frame": "common",
-          "image": "card_art/wanderer_common_2.png"
-        },
-        {
-          "id": "cyrene_common",
-          "name": "Cyrene",
-          "series": "Honkai: Star Rail",
-          "stars": 2,
-          "frame": "common",
-          "image": "card_art/cyrene_common.png"
-        },
-        {
-          "id": "tingyun_common",
-          "name": "Tingyun",
-          "series": "Honkai: Star Rail",
           "stars": 1,
           "frame": "common",
-          "image": "card_art/tingyun_common.png"
+          "image": "card_art/varka_common.png"
+        },
+        {
+          "id": "makoto_common_7",
+          "name": "Makoto Yuuki",
+          "series": "Ensemble Stars!",
+          "stars": 3,
+          "frame": "common",
+          "image": "card_art/makoto_common_7.png"
+        },
+        {
+          "id": "raika_common",
+          "name": "Raika Hojo",
+          "series": "Ensemble Stars!",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/raika_common.png"
         }
       ],
       "rewards": [
         {
-          "id": "seele_common_2",
-          "name": "Seele Vollerei & Veliona",
-          "series": "Honkai Impact 3rd",
-          "stars": 1,
-          "frame": "common",
-          "image": "card_art/seele_common_2.png"
+          "id": "akiyama_rare",
+          "name": "Akiyama Mizuki",
+          "series": "Project Sekai: Colorful Stage!",
+          "stars": 4,
+          "frame": "white",
+          "image": "card_art/akiyama_rare.png"
         },
         {
-          "id": "kusanagi_common",
-          "name": "Kusanagi Nene",
-          "series": "Project Sekai: Colorful Stage!",
+          "id": "columbina_common_2",
+          "name": "Columbina",
+          "series": "Genshin Impact",
           "stars": 3,
           "frame": "common",
-          "image": "card_art/kusanagi_common.png"
+          "image": "card_art/columbina_common_2.png"
+        },
+        {
+          "id": "mona_common",
+          "name": "Mona",
+          "series": "Genshin Impact",
+          "stars": 1,
+          "frame": "common",
+          "image": "card_art/mona_common.png"
         }
       ],
       "stock": 10,
-      "start_ts": 1796934850.9478598,
-      "expires_ts": 1797021250.9478598
+      "start_ts": 1797194052.9392912,
+      "expires_ts": 1797280452.9392912
     },
     {
-      "id": "lucky_merchant_1796934850_7518",
+      "id": "lucky_merchant_1797194052_5754",
       "template_id": "lucky_merchant",
       "wants": [
+        {
+          "id": "hyuna_common",
+          "name": "Hyuna",
+          "series": "Alien Stage",
+          "stars": 1,
+          "frame": "common",
+          "image": "card_art/hyuna_common.png"
+        },
         {
           "id": "iguro_common",
           "name": "Iguro Obanai",
@@ -64,95 +80,95 @@
           "image": "card_art/iguro_common.png"
         },
         {
-          "id": "ejiro_rare",
-          "name": "Eijirou Kirishima",
+          "id": "neito_common",
+          "name": "Neito Monoma",
           "series": "My Hero Academia",
-          "stars": 1,
+          "stars": 2,
           "frame": "common",
-          "image": "card_art/ejiro_rare.png"
-        },
-        {
-          "id": "tenya_common",
-          "name": "Tenya Iida",
-          "series": "My Hero Academia",
-          "stars": 1,
-          "frame": "common",
-          "image": "card_art/tenya_common.png"
+          "image": "card_art/neito_common.png"
         }
       ],
       "rewards": [
         {
-          "id": "ryomen_rare",
-          "name": "Ryomen Sukuna",
-          "series": "Jujutsu Kaisen",
-          "stars": 4,
-          "frame": "red",
-          "image": "card_art/ryomen_rare.png"
-        },
-        {
-          "id": "choso_common",
-          "name": "Choso",
-          "series": "Jujutsu Kaisen",
+          "id": "tabito_common",
+          "name": "Tabito Karasu",
+          "series": "BLUELOCK",
           "stars": 2,
           "frame": "common",
-          "image": "card_art/choso_common.png"
-        }
-      ],
-      "stock": 8,
-      "start_ts": 1796934850.9478598,
-      "expires_ts": 1797021250.9478598
-    },
-    {
-      "id": "collector_merchant_1796934850_2173",
-      "template_id": "collector_merchant",
-      "wants": [
-        {
-          "id": "taiga_rare",
-          "name": "Taiga Hoshibami",
-          "series": "Tokyo Debunker",
-          "stars": 4,
-          "frame": "red",
-          "image": "card_art/taiga_rare.png"
+          "image": "card_art/tabito_common.png"
         },
         {
-          "id": "yuri_common_3",
-          "name": "Yuri Isami",
-          "series": "Tokyo Debunker",
+          "id": "hawks_common_2",
+          "name": "Hawks",
+          "series": "My Hero Academia",
           "stars": 1,
           "frame": "common",
-          "image": "card_art/yuri_common_3.png"
-        }
-      ],
-      "rewards": [
-        {
-          "id": "kalvin_common",
-          "name": "Kelvin",
-          "series": "Path To Nowhere",
-          "stars": 2,
-          "frame": "common",
-          "image": "card_art/kalvin_common.png"
+          "image": "card_art/hawks_common_2.png"
         },
         {
-          "id": "zoya_common",
-          "name": "Zoya",
-          "series": "Path To Nowhere",
+          "id": "melissa_common",
+          "name": "Melissa Shield",
+          "series": "My Hero Academia",
           "stars": 2,
           "frame": "common",
-          "image": "card_art/zoya_common.png"
-        },
-        {
-          "id": "hestia_rare",
-          "name": "Hestia",
-          "series": "Path To Nowhere",
-          "stars": 4,
-          "frame": "orange",
-          "image": "card_art/hestia_rare.png"
+          "image": "card_art/melissa_common.png"
         }
       ],
       "stock": 10,
-      "start_ts": 1796934850.9478598,
-      "expires_ts": 1797021250.9478598
+      "start_ts": 1797194052.9392912,
+      "expires_ts": 1797280452.9392912
+    },
+    {
+      "id": "collector_merchant_1797194052_2446",
+      "template_id": "collector_merchant",
+      "wants": [
+        {
+          "id": "alan_common",
+          "name": "Shohei Haizono",
+          "series": "Tokyo Debunker",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/alan_common.png"
+        },
+        {
+          "id": "rise_rare",
+          "name": "Rise Kujikawa",
+          "series": "Persona",
+          "stars": 4,
+          "frame": "pink",
+          "image": "card_art/rise_rare.png"
+        },
+        {
+          "id": "makoto_common_2",
+          "name": "Makoto Niijima",
+          "series": "Persona",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/makoto_common_2.png"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "vanilla_common",
+          "name": "Vanilla",
+          "series": "Path To Nowhere",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/vanilla_common.png"
+        },
+        {
+          "id": "female_common_2",
+          "name": "Female Chief",
+          "series": "Path To Nowhere",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/female_common_2.png"
+        }
+      ],
+      "stock": 10,
+      "start_ts": 1797194052.9392912,
+      "expires_ts": 1797280452.9392912
     }
   ],
-  "next_generation_at": 1797194051.9530025
+  "next_generation_at": null
 }
