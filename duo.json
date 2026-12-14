@@ -520,33 +520,6 @@
       "player_b": "1080702439554043976",
       "started_at": 1797127389.3707087,
       "channel_id": 1540149985650282596
-    },
-    "cae5081d-06aa-42a8-adc9-b84dd15a611e": {
-      "type": "claim_series",
-      "target": 15,
-      "label": "Claim cards from 15 different series together",
-      "progress": 0,
-      "series_seen": [
-        "Danganronpa",
-        "Pita-Ten",
-        "Silver Palace",
-        "Spongebob Squarepants",
-        "NU: Carnival",
-        "Call of Duty",
-        "MILGRAM",
-        "Catherine: Full Body",
-        "Limbus Company",
-        "Into The Light, Once Again",
-        "Genshin Impact",
-        "Percy Jackson and The Olympians",
-        "Puella Magi Madoka Magica",
-        "Arknights: Endfield"
-      ],
-      "id": "cae5081d-06aa-42a8-adc9-b84dd15a611e",
-      "player_a": "1044689720883548270",
-      "player_b": "1127569173405507654",
-      "started_at": 1797185603.3126273,
-      "channel_id": 1579924823612727296
     }
   },
   "weekly": {
@@ -6561,6 +6534,18 @@
         "timestamp": 1797181664.9677236,
         "partner_id": "857936117134524456"
       }
+    ],
+    "1044689720883548270": [
+      {
+        "timestamp": 1797228674.924029,
+        "partner_id": "1127569173405507654"
+      }
+    ],
+    "1127569173405507654": [
+      {
+        "timestamp": 1797228674.924029,
+        "partner_id": "1044689720883548270"
+      }
     ]
   },
   "cooldowns": {
@@ -7057,7 +7042,9 @@
     "1016541914935345182": 1797123533.0341778,
     "1248629973447606283": 1797178119.0195265,
     "857936117134524456": 1797181664.9677236,
-    "944955870280835122": 1797181664.9677236
+    "944955870280835122": 1797181664.9677236,
+    "1044689720883548270": 1797228674.924029,
+    "1127569173405507654": 1797228674.924029
   },
   "bonus": {
     "777925664358531102": {
@@ -14250,7 +14237,7 @@
     },
     "1044689720883548270": {
       "drop": 0,
-      "claim": 0
+      "claim": 1
     },
     "1462987198780411987": {
       "drop": 0,
@@ -14306,7 +14293,7 @@
     },
     "1127569173405507654": {
       "drop": 0,
-      "claim": 0
+      "claim": 1
     },
     "944955870280835122": {
       "drop": 0,
