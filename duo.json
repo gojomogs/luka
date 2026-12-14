@@ -522,6 +522,21 @@
       "player_b": "1197667451786248332",
       "started_at": 1797289934.6965606,
       "channel_id": 1543394744422506596
+    },
+    "88620e4b-02a5-4ed8-a38c-18cd1b88c7ad": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [
+        "My Hero Academia",
+        "Fate Series"
+      ],
+      "id": "88620e4b-02a5-4ed8-a38c-18cd1b88c7ad",
+      "player_a": "894445820613644318",
+      "player_b": "826335464532607031",
+      "started_at": 1797292182.8187366,
+      "channel_id": 1543271193535184926
     }
   },
   "weekly": {
@@ -7473,7 +7488,7 @@
       "claim": 23
     },
     "826335464532607031": {
-      "drop": 5,
+      "drop": 4,
       "claim": 16
     },
     "539981369477038091": {
