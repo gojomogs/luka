@@ -494,7 +494,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 49,
+      "progress": 50,
       "id": "e0e606e4-879b-4dc2-8486-8b4ecc945035",
       "player_a": "1122003954436407336",
       "player_b": "989728138219094057",
@@ -563,6 +563,20 @@
       "player_b": "1576541379092418580",
       "started_at": 1797343207.5072966,
       "channel_id": 1545569633959018597
+    },
+    "aa4f7a4e-2030-4725-9e79-3fd3d422c238": {
+      "type": "claim_characters",
+      "target": 20,
+      "label": "Obtain 20 unique characters together",
+      "progress": 0,
+      "characters_seen": [
+        "Richter Belmont"
+      ],
+      "id": "aa4f7a4e-2030-4725-9e79-3fd3d422c238",
+      "player_a": "697803266150629416",
+      "player_b": "905294901082738749",
+      "started_at": 1797346872.3104217,
+      "channel_id": 1548834752914653254
     }
   },
   "weekly": {
