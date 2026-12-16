@@ -603,7 +603,8 @@
       "series_seen": [
         "Limbus Company",
         "Dr. Stone",
-        "Neverness to Everness"
+        "Neverness to Everness",
+        "Project: Edens Garden"
       ],
       "id": "9527fae7-cf57-4221-aaa9-e15343a63902",
       "player_a": "1125010005066784860",
@@ -615,12 +616,23 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 7,
+      "progress": 8,
       "id": "ae1e39d9-3ccd-4455-9c32-1304105c4cc9",
       "player_a": "857936117134524456",
       "player_b": "1317150495491625113",
       "started_at": 1797412242.0338404,
       "channel_id": 1580801205184106496
+    },
+    "61d7f99b-3212-4e3d-922a-3a4f91c9d0a7": {
+      "type": "claim_count",
+      "target": 60,
+      "label": "Claim 60 cards together",
+      "progress": 0,
+      "id": "61d7f99b-3212-4e3d-922a-3a4f91c9d0a7",
+      "player_a": "1112468374358868129",
+      "player_b": "1411686981468946664",
+      "started_at": 1797414822.3392515,
+      "channel_id": 1565048192028909578
     }
   },
   "weekly": {
