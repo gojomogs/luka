@@ -575,7 +575,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 49,
+      "progress": 50,
       "id": "ae1e39d9-3ccd-4455-9c32-1304105c4cc9",
       "player_a": "857936117134524456",
       "player_b": "1317150495491625113",
@@ -609,6 +609,20 @@
       "player_b": "1299833889166065743",
       "started_at": 1797450870.510362,
       "channel_id": 1543679663745011732
+    },
+    "98272dac-a88f-4974-b8ba-32f903d40d59": {
+      "type": "claim_characters",
+      "target": 20,
+      "label": "Obtain 20 unique characters together",
+      "progress": 0,
+      "characters_seen": [
+        "Idia Shroud"
+      ],
+      "id": "98272dac-a88f-4974-b8ba-32f903d40d59",
+      "player_a": "911330071464267776",
+      "player_b": "1029068754526687232",
+      "started_at": 1797473153.2899373,
+      "channel_id": 1567633173108752435
     }
   },
   "weekly": {
