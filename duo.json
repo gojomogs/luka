@@ -618,7 +618,8 @@
         "Demon",
         "Soma Cruz",
         "Yori Asanagi",
-        "Kaito Momota"
+        "Kaito Momota",
+        "Kagari Mimi"
       ],
       "id": "98272dac-a88f-4974-b8ba-32f903d40d59",
       "player_a": "911330071464267776",
@@ -630,12 +631,26 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 5,
+      "progress": 7,
       "id": "60584284-a69b-45d2-b352-29c797eb6d17",
       "player_a": "735119062585049229",
       "player_b": "617162611687161859",
       "started_at": 1797477697.7251835,
       "channel_id": 1545663596413849601
+    },
+    "de82f55d-066c-49d4-b981-aedf3d9ecd55": {
+      "type": "claim_characters",
+      "target": 20,
+      "label": "Obtain 20 unique characters together",
+      "progress": 0,
+      "characters_seen": [
+        "The Winged Lion"
+      ],
+      "id": "de82f55d-066c-49d4-b981-aedf3d9ecd55",
+      "player_a": "1401622768214347796",
+      "player_b": "1016541914935345182",
+      "started_at": 1797486153.5822906,
+      "channel_id": 1540149985650282596
     }
   },
   "weekly": {
@@ -10151,7 +10166,7 @@
     },
     "735119062585049229": {
       "drop": 3,
-      "claim": 5
+      "claim": 4
     },
     "883566614564450335": {
       "drop": 32,
@@ -13735,7 +13750,7 @@
     },
     "547774305803436032": {
       "drop": 0,
-      "claim": 1
+      "claim": 0
     },
     "729686302877810805": {
       "drop": 0,
