@@ -650,13 +650,29 @@
         "Lucilla",
         "Hikaru",
         "Baron Bunny",
-        "Chixia"
+        "Chixia",
+        "Son Goku"
       ],
       "id": "de82f55d-066c-49d4-b981-aedf3d9ecd55",
       "player_a": "1401622768214347796",
       "player_b": "1016541914935345182",
       "started_at": 1797486153.5822906,
       "channel_id": 1540149985650282596
+    },
+    "78c1b9ff-693c-4e0e-9507-3e26bb08cc6c": {
+      "type": "claim_characters",
+      "target": 20,
+      "label": "Obtain 20 unique characters together",
+      "progress": 0,
+      "characters_seen": [
+        "Wakaba Mutsumi",
+        "Kanato Sakamaki"
+      ],
+      "id": "78c1b9ff-693c-4e0e-9507-3e26bb08cc6c",
+      "player_a": "982952116039598161",
+      "player_b": "1489605758487236800",
+      "started_at": 1797489934.7855196,
+      "channel_id": 1543268797119729704
     }
   },
   "weekly": {
@@ -7323,8 +7339,8 @@
       "claim": 0
     },
     "982952116039598161": {
-      "drop": 8,
-      "claim": 4
+      "drop": 6,
+      "claim": 2
     },
     "496456569496535051": {
       "drop": 0,
