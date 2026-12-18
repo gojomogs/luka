@@ -557,7 +557,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 0,
+      "progress": 1,
       "id": "df0ca94a-4c4f-4ee8-a8df-e5d68471b212",
       "player_a": "1208748350523052062",
       "player_b": "688313291532926976",
@@ -615,6 +615,20 @@
       "player_b": "1313492632076550156",
       "started_at": 1797570567.5088828,
       "channel_id": 1545569633959018597
+    },
+    "faafc2ea-c258-409c-8e47-02856acc5107": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [
+        "Toradora!"
+      ],
+      "id": "faafc2ea-c258-409c-8e47-02856acc5107",
+      "player_a": "899114077706657852",
+      "player_b": "551877849192202255",
+      "started_at": 1797608516.7541363,
+      "channel_id": 1570123539527503883
     }
   },
   "weekly": {
