@@ -544,7 +544,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 53,
+      "progress": 54,
       "id": "41803acf-dff8-4837-b803-7fc887b396eb",
       "player_a": "1515535105140064338",
       "player_b": "737098353485021206",
@@ -578,7 +578,8 @@
         "Monkey D. Luffy",
         "Josh Bailey",
         "Garofano",
-        "Yu Sui"
+        "Yu Sui",
+        "Minase Rio"
       ],
       "id": "85fe1e9a-7010-4a19-8e81-22d6d5e012e0",
       "player_a": "1157782319483068476",
@@ -629,6 +630,17 @@
       "player_b": "132323098224492544",
       "started_at": 1797520657.9476964,
       "channel_id": 1570123539527503883
+    },
+    "9a2102b9-c6f2-4e35-b65d-80a761807311": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "9a2102b9-c6f2-4e35-b65d-80a761807311",
+      "player_a": "1409796045118115913",
+      "player_b": "435630813011378187",
+      "started_at": 1797563331.3897858,
+      "channel_id": 1543386056240406528
     }
   },
   "weekly": {
@@ -14067,7 +14079,7 @@
     },
     "1112064718958493806": {
       "drop": 0,
-      "claim": 3
+      "claim": 2
     },
     "1433262269155770449": {
       "drop": 0,
