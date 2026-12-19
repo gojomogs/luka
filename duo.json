@@ -474,7 +474,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 50,
+      "progress": 51,
       "id": "60584284-a69b-45d2-b352-29c797eb6d17",
       "player_a": "735119062585049229",
       "player_b": "617162611687161859",
@@ -542,7 +542,8 @@
       "label": "Claim cards from 15 different series together",
       "progress": 0,
       "series_seen": [
-        "Project Sekai: Colorful Stage!"
+        "Project Sekai: Colorful Stage!",
+        "Holostars"
       ],
       "id": "b9a58aff-ba96-4354-9918-6aec7b87d613",
       "player_a": "417141882611826688",
@@ -560,6 +561,17 @@
       "player_a": "1286641208176934996",
       "player_b": "836214830662025227",
       "started_at": 1797683714.210841,
+      "channel_id": 1543268797119729704
+    },
+    "b4a81a15-346a-4d49-87ec-c40765586a7a": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "b4a81a15-346a-4d49-87ec-c40765586a7a",
+      "player_a": "982952116039598161",
+      "player_b": "1310028877485314098",
+      "started_at": 1797683974.9033694,
       "channel_id": 1543268797119729704
     }
   },
