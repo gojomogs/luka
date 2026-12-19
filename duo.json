@@ -496,7 +496,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 3,
+      "progress": 4,
       "id": "9a2102b9-c6f2-4e35-b65d-80a761807311",
       "player_a": "1409796045118115913",
       "player_b": "435630813011378187",
@@ -577,7 +577,8 @@
         "DC",
         "Corpse Party",
         "Reverse: 1999",
-        "Arcane"
+        "Arcane",
+        "Lord Of The Mysteries"
       ],
       "id": "d92afc3c-9719-40df-8fd6-0c95758d20a4",
       "player_a": "1286641208176934996",
@@ -589,7 +590,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 1,
+      "progress": 2,
       "id": "b4a81a15-346a-4d49-87ec-c40765586a7a",
       "player_a": "982952116039598161",
       "player_b": "1310028877485314098",
@@ -606,6 +607,18 @@
       "player_b": "1321065001212969044",
       "started_at": 1797685983.554043,
       "channel_id": 1580819688617943090
+    },
+    "2954dccb-7cf1-489c-b7ed-e9801850f4b7": {
+      "type": "claim_series",
+      "target": 15,
+      "label": "Claim cards from 15 different series together",
+      "progress": 0,
+      "series_seen": [],
+      "id": "2954dccb-7cf1-489c-b7ed-e9801850f4b7",
+      "player_a": "1427701023102734481",
+      "player_b": "1287784193987711000",
+      "started_at": 1797701515.4644923,
+      "channel_id": 1569069406615638196
     }
   },
   "weekly": {
