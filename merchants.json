@@ -1,174 +1,158 @@
 {
   "merchants": [
     {
-      "id": "voyager_merchant_1797712459_1124",
+      "id": "voyager_merchant_1797971663_1427",
       "template_id": "voyager_merchant",
       "wants": [
         {
-          "id": "alyosha_common",
-          "name": "Alyosha",
+          "id": "elysia_common",
+          "name": "Elysia",
+          "series": "Honkai Impact 3rd",
+          "stars": 1,
+          "frame": "common",
+          "image": "card_art/elysia_common.png"
+        },
+        {
+          "id": "durin_common_2",
+          "name": "Durin",
           "series": "Genshin Impact",
           "stars": 1,
           "frame": "common",
-          "image": "card_art/alyosha_common.png"
-        },
-        {
-          "id": "ifa_common",
-          "name": "Ifa",
-          "series": "Genshin Impact",
-          "stars": 3,
-          "frame": "common",
-          "image": "card_art/ifa_common.png"
-        },
-        {
-          "id": "yumemizuki_common",
-          "name": "Yumemizuki Mizuki",
-          "series": "Genshin Impact",
-          "stars": 1,
-          "frame": "common",
-          "image": "card_art/yumemizuki_common.png"
+          "image": "card_art/durin_common_2.png"
         }
       ],
       "rewards": [
         {
-          "id": "xilonen_common",
-          "name": "Xilonen",
-          "series": "Genshin Impact",
-          "stars": 2,
+          "id": "pela_common",
+          "name": "Pela",
+          "series": "Honkai: Star Rail",
+          "stars": 1,
           "frame": "common",
-          "image": "card_art/xilonen_common.png"
+          "image": "card_art/pela_common.png"
         },
         {
-          "id": "robin_rare",
-          "name": "Robin",
-          "series": "Honkai: Star Rail",
-          "stars": 4,
-          "frame": "yellow",
-          "image": "card_art/robin_rare.png"
+          "id": "fu_common_4",
+          "name": "Fu Hua & Herrscher of Sentience",
+          "series": "Honkai Impact 3rd",
+          "stars": 1,
+          "frame": "common",
+          "image": "card_art/fu_common_4.png"
+        },
+        {
+          "id": "asahina_common_2",
+          "name": "Asahina Mafuyu",
+          "series": "Project Sekai: Colorful Stage!",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/asahina_common_2.png"
         }
       ],
       "stock": 10,
-      "start_ts": 1797712459.860905,
-      "expires_ts": 1797798859.860905
+      "start_ts": 1797971663.4291456,
+      "expires_ts": 1798058063.4291456
     },
     {
-      "id": "lucky_merchant_1797712459_1076",
+      "id": "lucky_merchant_1797971663_2704",
       "template_id": "lucky_merchant",
       "wants": [
         {
-          "id": "hyuna_rare",
-          "name": "Hyuna",
-          "series": "Alien Stage",
-          "stars": 4,
-          "frame": "orange",
-          "image": "card_art/hyuna_rare.png"
+          "id": "best_common",
+          "name": "Best Jeanist",
+          "series": "My Hero Academia",
+          "stars": 1,
+          "frame": "common",
+          "image": "card_art/best_common.png"
         },
         {
-          "id": "fushiguro_common",
-          "name": "Fushiguro Megumi",
+          "id": "itadori_common",
+          "name": "Itadori Yuji",
           "series": "Jujutsu Kaisen",
           "stars": 1,
           "frame": "common",
-          "image": "card_art/fushiguro_common.png"
-        },
-        {
-          "id": "gyutaro_common",
-          "name": "Gyutaro",
-          "series": "Kimetsu no Yaiba",
-          "stars": 2,
-          "frame": "common",
-          "image": "card_art/gyutaro_common.png"
+          "image": "card_art/itadori_common.png"
         }
       ],
       "rewards": [
         {
-          "id": "neito_common",
-          "name": "Neito Monoma",
+          "id": "sae_rare",
+          "name": "Sae Itoshi",
+          "series": "BLUELOCK",
+          "stars": 4,
+          "frame": "blue",
+          "image": "card_art/sae_rare.png"
+        },
+        {
+          "id": "ivan_rare",
+          "name": "Ivan",
+          "series": "Alien Stage",
+          "stars": 4,
+          "frame": "purple",
+          "image": "card_art/ivan_rare.png"
+        },
+        {
+          "id": "eijirou_common",
+          "name": "Eijirou Kirishima",
           "series": "My Hero Academia",
           "stars": 2,
           "frame": "common",
-          "image": "card_art/neito_common.png"
-        },
-        {
-          "id": "kiyora_common",
-          "name": "Kiyora Jin",
-          "series": "BLUELOCK",
-          "stars": 1,
-          "frame": "common",
-          "image": "card_art/kiyora_common.png"
-        },
-        {
-          "id": "izuku_rare",
-          "name": "Izuku Midoriya",
-          "series": "My Hero Academia",
-          "stars": 3,
-          "frame": "common",
-          "image": "card_art/izuku_rare.png"
+          "image": "card_art/eijirou_common.png"
         }
       ],
       "stock": 10,
-      "start_ts": 1797712459.860905,
-      "expires_ts": 1797798859.860905
+      "start_ts": 1797971663.4291456,
+      "expires_ts": 1798058063.4291456
     },
     {
-      "id": "collector_merchant_1797712459_8639",
+      "id": "collector_merchant_1797971663_3786",
       "template_id": "collector_merchant",
       "wants": [
         {
-          "id": "lyca_common",
-          "name": "Lyca Colt",
-          "series": "Tokyo Debunker",
-          "stars": 2,
-          "frame": "common",
-          "image": "card_art/lyca_common.png"
-        },
-        {
-          "id": "mcqueen_common",
-          "name": "McQueen",
+          "id": "hestia_rare",
+          "name": "Hestia",
           "series": "Path To Nowhere",
-          "stars": 2,
-          "frame": "common",
-          "image": "card_art/mcqueen_common.png"
+          "stars": 4,
+          "frame": "orange",
+          "image": "card_art/hestia_rare.png"
         },
         {
-          "id": "towa_common",
-          "name": "Towa Otonashi",
-          "series": "Tokyo Debunker",
+          "id": "enfer_common",
+          "name": "Enfer",
+          "series": "Path To Nowhere",
+          "stars": 3,
+          "frame": "common",
+          "image": "card_art/enfer_common.png"
+        },
+        {
+          "id": "tatsuya_common",
+          "name": "Tatsuya Suou",
+          "series": "Persona",
           "stars": 2,
           "frame": "common",
-          "image": "card_art/towa_common.png"
+          "image": "card_art/tatsuya_common.png"
         }
       ],
       "rewards": [
         {
-          "id": "makoto_common_6",
-          "name": "Makoto Yuki",
-          "series": "Persona",
-          "stars": 3,
-          "frame": "common",
-          "image": "card_art/makoto_common_6.png"
-        },
-        {
-          "id": "ren_common_3",
-          "name": "Ren Amamiya",
-          "series": "Persona",
-          "stars": 3,
-          "frame": "common",
-          "image": "card_art/ren_common_3.png"
-        },
-        {
-          "id": "du_common",
-          "name": "Du Ruo",
-          "series": "Path To Nowhere",
+          "id": "subaru_common",
+          "name": "Subaru Kagami",
+          "series": "Tokyo Debunker",
           "stars": 1,
           "frame": "common",
-          "image": "card_art/du_common.png"
+          "image": "card_art/subaru_common.png"
+        },
+        {
+          "id": "labyrinth_common",
+          "name": "Labyrinth",
+          "series": "Path To Nowhere",
+          "stars": 2,
+          "frame": "common",
+          "image": "card_art/labyrinth_common.png"
         }
       ],
       "stock": 10,
-      "start_ts": 1797712459.860905,
-      "expires_ts": 1797798859.860905
+      "start_ts": 1797971663.4291456,
+      "expires_ts": 1798058063.4291456
     }
   ],
-  "next_generation_at": 1797971661.820007
+  "next_generation_at": null
 }
