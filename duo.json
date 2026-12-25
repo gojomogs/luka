@@ -503,7 +503,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 56,
+      "progress": 57,
       "id": "fcc10468-20ab-4363-aa0f-e6c4f9faa793",
       "player_a": "886247125292306432",
       "player_b": "859836902119309325",
@@ -563,6 +563,17 @@
       "player_b": "1080395737558417408",
       "started_at": 1798215679.7814422,
       "channel_id": 1553776711932313634
+    },
+    "abac12e5-3e3f-47b3-be1d-94fe74abf2f5": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "abac12e5-3e3f-47b3-be1d-94fe74abf2f5",
+      "player_a": "1427701023102734481",
+      "player_b": "1411686981468946664",
+      "started_at": 1798223782.3424187,
+      "channel_id": 1543944315691335701
     }
   },
   "weekly": {
