@@ -427,7 +427,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 4,
+      "progress": 5,
       "id": "df0ca94a-4c4f-4ee8-a8df-e5d68471b212",
       "player_a": "1208748350523052062",
       "player_b": "688313291532926976",
@@ -504,7 +504,7 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 1,
+      "progress": 2,
       "id": "abac12e5-3e3f-47b3-be1d-94fe74abf2f5",
       "player_a": "1427701023102734481",
       "player_b": "1411686981468946664",
@@ -558,6 +558,17 @@
       "player_b": "931895535504359434",
       "started_at": 1798373620.253083,
       "channel_id": 1580725226688352437
+    },
+    "e613d4f0-9b03-47d9-8e8c-c680a4bf0331": {
+      "type": "claim_rarity4",
+      "target": 10,
+      "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
+      "progress": 0,
+      "id": "e613d4f0-9b03-47d9-8e8c-c680a4bf0331",
+      "player_a": "1058900013201231992",
+      "player_b": "899114077706657852",
+      "started_at": 1798391270.5417047,
+      "channel_id": 1573836577384440021
     }
   },
   "weekly": {
@@ -8200,7 +8211,7 @@
       "claim": 0
     },
     "1208748350523052062": {
-      "drop": 9,
+      "drop": 0,
       "claim": 14
     },
     "1399549061043978335": {
@@ -13848,8 +13859,8 @@
       "claim": 49
     },
     "1473475651725164714": {
-      "drop": 10,
-      "claim": 36
+      "drop": 9,
+      "claim": 35
     },
     "1415199399469908020": {
       "drop": 0,
