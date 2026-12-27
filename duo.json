@@ -550,13 +550,28 @@
       "label": "Obtain 20 unique characters together",
       "progress": 0,
       "characters_seen": [
-        "Merold"
+        "Merold",
+        "Tachibana Sherry"
       ],
       "id": "5050e3ee-a118-4855-98ed-49915fec4940",
       "player_a": "834374188042289162",
       "player_b": "547774305803436032",
       "started_at": 1798372874.0704389,
       "channel_id": 1586711906402697267
+    },
+    "bb7a22aa-3d59-47cb-98c8-376d58135c50": {
+      "type": "claim_characters",
+      "target": 20,
+      "label": "Obtain 20 unique characters together",
+      "progress": 0,
+      "characters_seen": [
+        "Lu Heyang"
+      ],
+      "id": "bb7a22aa-3d59-47cb-98c8-376d58135c50",
+      "player_a": "823151930414333963",
+      "player_b": "931895535504359434",
+      "started_at": 1798373620.253083,
+      "channel_id": 1580725226688352437
     }
   },
   "weekly": {
@@ -14983,7 +14998,7 @@
       "claim": 9
     },
     "896064379047530536": {
-      "drop": 9,
+      "drop": 8,
       "claim": 10
     },
     "1100012454030888981": {
