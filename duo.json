@@ -535,33 +535,6 @@
       "started_at": 1798391270.5417047,
       "channel_id": 1573836577384440021
     },
-    "0f8ab1b9-8464-4b2d-986e-48e3dfbebf83": {
-      "type": "claim_series",
-      "target": 15,
-      "label": "Claim cards from 15 different series together",
-      "progress": 0,
-      "series_seen": [
-        "Witch Hat Atelier",
-        "Path To Nowhere",
-        "Q-Kou",
-        "Death Note",
-        "Danganronpa",
-        "BLUELOCK",
-        "Pink Bitch Club",
-        "Servamp",
-        "Special Civil Servant",
-        "Night of Shadows",
-        "The Quintessential Quintuplets",
-        "Ouran Highschool Host Club",
-        "Zenless Zone Zero",
-        "Magical Girl Witch Trials"
-      ],
-      "id": "0f8ab1b9-8464-4b2d-986e-48e3dfbebf83",
-      "player_a": "420699083238539285",
-      "player_b": "1178380074001645660",
-      "started_at": 1798422447.242671,
-      "channel_id": 1548954162337943572
-    },
     "fdcc77df-f229-4f45-a663-faa65fceddbf": {
       "type": "claim_series",
       "target": 15,
@@ -580,7 +553,8 @@
         "Tokyo Debunker",
         "My Little Pony",
         "Honkai: Star Rail",
-        "Neverness to Everness"
+        "Neverness to Everness",
+        "Silver Palace"
       ],
       "id": "fdcc77df-f229-4f45-a663-faa65fceddbf",
       "player_a": "1320791571175575664",
@@ -4649,6 +4623,10 @@
       {
         "timestamp": 1796818402.1115053,
         "partner_id": "1178380074001645660"
+      },
+      {
+        "timestamp": 1798481788.8552341,
+        "partner_id": "1178380074001645660"
       }
     ],
     "1178380074001645660": [
@@ -4670,6 +4648,10 @@
       },
       {
         "timestamp": 1796818402.1115053,
+        "partner_id": "420699083238539285"
+      },
+      {
+        "timestamp": 1798481788.8552341,
         "partner_id": "420699083238539285"
       }
     ],
@@ -7559,8 +7541,8 @@
     "1382686382690013196": 1797053723.8506155,
     "1273199528614563961": 1790512998.1729646,
     "1295041201095053515": 1794658733.4689765,
-    "420699083238539285": 1796818402.1115053,
-    "1178380074001645660": 1796818402.1115053,
+    "420699083238539285": 1798481788.8552341,
+    "1178380074001645660": 1798481788.8552341,
     "1321274187045666918": 1789508021.142022,
     "551877849192202255": 1798384039.2920916,
     "1058900013201231992": 1796671273.0858684,
@@ -7944,7 +7926,7 @@
       "claim": 2
     },
     "946804868851585115": {
-      "drop": 9,
+      "drop": 8,
       "claim": 12
     },
     "1344738272924143750": {
@@ -8088,16 +8070,16 @@
       "claim": 10
     },
     "420699083238539285": {
-      "drop": 24,
-      "claim": 24
+      "drop": 25,
+      "claim": 25
     },
     "1015773671081656331": {
       "drop": 0,
       "claim": 37
     },
     "1178380074001645660": {
-      "drop": 35,
-      "claim": 35
+      "drop": 36,
+      "claim": 36
     },
     "936932775393632266": {
       "drop": 42,
@@ -10080,7 +10062,7 @@
       "claim": 0
     },
     "934498436575813693": {
-      "drop": 30,
+      "drop": 29,
       "claim": 33
     },
     "907154246913384470": {
