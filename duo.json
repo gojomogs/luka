@@ -571,33 +571,6 @@
       "started_at": 1798427081.0304034,
       "channel_id": 1579893006553849977
     },
-    "f9de3b41-b4d1-4055-a4ae-eebc2011f07f": {
-      "type": "claim_series",
-      "target": 15,
-      "label": "Claim cards from 15 different series together",
-      "progress": 0,
-      "series_seen": [
-        "Zenless Zone Zero",
-        "Cosmic Princess Kaguya",
-        "Life Makeover",
-        "Project Sekai: Colorful Stage!",
-        "The Fragrant Flower Blooms With Dignity",
-        "Spongebob Squarepants",
-        "Dungeon Meshi",
-        "My Hero Academia",
-        "Ensemble Stars!",
-        "Proof of Dignity",
-        "Re: Zero - Starting Life in Another World",
-        "Haikyuu!!",
-        "I Want to Love You Till Your Dying Day",
-        "Ace Attorney"
-      ],
-      "id": "f9de3b41-b4d1-4055-a4ae-eebc2011f07f",
-      "player_a": "417141882611826688",
-      "player_b": "1122003954436407336",
-      "started_at": 1798431895.7332587,
-      "channel_id": 1543597816419459122
-    },
     "08c52d25-176b-4641-9e9e-9b894df0d0eb": {
       "type": "claim_series",
       "target": 15,
@@ -3733,6 +3706,10 @@
       {
         "timestamp": 1798181835.8158798,
         "partner_id": "989728138219094057"
+      },
+      {
+        "timestamp": 1798445653.6681414,
+        "partner_id": "417141882611826688"
       }
     ],
     "417141882611826688": [
@@ -3770,6 +3747,10 @@
       },
       {
         "timestamp": 1797704880.103717,
+        "partner_id": "1122003954436407336"
+      },
+      {
+        "timestamp": 1798445653.6681414,
         "partner_id": "1122003954436407336"
       }
     ],
@@ -7463,8 +7444,8 @@
     "925445064254181386": 1790258108.5306945,
     "954126116073898014": 1786529923.1297772,
     "1026221051862073415": 1786529923.1297772,
-    "1122003954436407336": 1798181835.8158798,
-    "417141882611826688": 1797704880.103717,
+    "1122003954436407336": 1798445653.6681414,
+    "417141882611826688": 1798445653.6681414,
     "869324549735477248": 1786534696.959487,
     "1506759467910303784": 1786547050.0117524,
     "451857895064207380": 1786549655.8234072,
@@ -9793,7 +9774,7 @@
     },
     "417141882611826688": {
       "drop": 0,
-      "claim": 6
+      "claim": 7
     },
     "658702243100491791": {
       "drop": 10,
@@ -11033,7 +11014,7 @@
     },
     "1122003954436407336": {
       "drop": 0,
-      "claim": 16
+      "claim": 17
     },
     "1028538307975589939": {
       "drop": 0,
