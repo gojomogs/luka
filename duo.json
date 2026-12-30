@@ -554,12 +554,26 @@
       "type": "claim_rarity4",
       "target": 10,
       "label": "Collect 10 \u2605\u2605\u2605\u2605 cards together",
-      "progress": 0,
+      "progress": 1,
       "id": "35de02c7-1c85-40bb-8f2f-bc7823d186c7",
       "player_a": "1112064718958493806",
       "player_b": "1096329518991560764",
       "started_at": 1798615854.1914885,
       "channel_id": 1587663757130203329
+    },
+    "d9244a4b-4d11-4321-bf76-f420923b30e5": {
+      "type": "claim_characters",
+      "target": 20,
+      "label": "Obtain 20 unique characters together",
+      "progress": 0,
+      "characters_seen": [
+        "Jogasaki Noa"
+      ],
+      "id": "d9244a4b-4d11-4321-bf76-f420923b30e5",
+      "player_a": "1112468374358868129",
+      "player_b": "1499001091801612329",
+      "started_at": 1798617076.7983077,
+      "channel_id": 1565048192028909578
     }
   },
   "weekly": {
@@ -11181,7 +11195,7 @@
       "claim": 11
     },
     "1112468374358868129": {
-      "drop": 2,
+      "drop": 1,
       "claim": 16
     },
     "1271018988486524961": {
@@ -11225,7 +11239,7 @@
       "claim": 0
     },
     "1491745095106428958": {
-      "drop": 6,
+      "drop": 5,
       "claim": 19
     },
     "685495043452305432": {
