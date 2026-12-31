@@ -502,7 +502,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 54,
+      "progress": 55,
       "id": "c6048c23-4b75-4d4c-af61-6dd06f0771fc",
       "player_a": "1125010005066784860",
       "player_b": "886247125292306432",
@@ -524,7 +524,7 @@
       "type": "claim_count",
       "target": 60,
       "label": "Claim 60 cards together",
-      "progress": 34,
+      "progress": 35,
       "id": "02762a78-fd48-4cef-9b33-90598778e9c3",
       "player_a": "1507994684314747000",
       "player_b": "1416163325968126164",
@@ -576,7 +576,9 @@
       "target": 15,
       "label": "Claim cards from 15 different series together",
       "progress": 0,
-      "series_seen": [],
+      "series_seen": [
+        "Phantom Busters"
+      ],
       "id": "3250a94d-2b97-4aac-8860-cdcebefa8e85",
       "player_a": "1095575350035091476",
       "player_b": "1183826856449953822",
@@ -7953,7 +7955,7 @@
       "claim": 0
     },
     "886247125292306432": {
-      "drop": 4,
+      "drop": 3,
       "claim": 27
     },
     "1038095869674799134": {
@@ -15066,7 +15068,7 @@
     },
     "857936117134524456": {
       "drop": 3,
-      "claim": 5
+      "claim": 4
     },
     "1044689720883548270": {
       "drop": 3,
